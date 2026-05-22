@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+.vs/
+*.userprefs
+
+# Rider
+.idea/
+
+# Environment / secrets
+appsettings.*.local.json
+*.local.json
+.env
+.env.*
+
+# Docker volumes (se criados localmente)
+docker/volumes/

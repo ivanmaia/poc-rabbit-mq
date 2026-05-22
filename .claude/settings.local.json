@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\src\\\\rabbit\" -Force)",
+      "Bash(Select-Object -First 30)",
+      "Bash(dotnet --version)",
+      "Bash(dotnet --list-sdks)",
+      "Bash(mkdir -p C:\\\\src\\\\rabbit\\\\poc\\\\src)",
+      "Bash(mkdir -p C:\\\\src\\\\rabbit\\\\poc\\\\docker\\\\rabbitmq)",
+      "Bash(dotnet new *)",
+      "PowerShell(New-Item *)",
+      "PowerShell(Get-ChildItem *)"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.*" />
+    <PackageReference Include="Sentry.AspNetCore" Version="5.*" />
+    <PackageReference Include="Sentry.OpenTelemetry" Version="5.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Awx.Messaging\Awx.Messaging.csproj" />
+    <ProjectReference Include="..\Awx.Contracts.Checkout\Awx.Contracts.Checkout.csproj" />
+    <ProjectReference Include="..\Awx.Contracts.Billing\Awx.Contracts.Billing.csproj" />
+  </ItemGroup>
+
+</Project>

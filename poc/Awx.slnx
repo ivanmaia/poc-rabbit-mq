@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Awx.Billing/Awx.Billing.csproj" />
+    <Project Path="src/Awx.Checkout/Awx.Checkout.csproj" />
+    <Project Path="src/Awx.Contracts.Billing/Awx.Contracts.Billing.csproj" />
+    <Project Path="src/Awx.Contracts.Checkout/Awx.Contracts.Checkout.csproj" />
+    <Project Path="src/Awx.Messaging/Awx.Messaging.csproj" />
+  </Folder>
+</Solution>
